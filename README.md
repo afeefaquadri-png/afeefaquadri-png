@@ -1,4 +1,4 @@
-<h1 align="center">Afeefa Quadri</h1>
+<h1 align="center">Afeefa Albeena Sheikh</h1>
 <p align="center">
   <strong>AI/ML Engineer · GenAI Developer</strong><br/>
   LangChain · RAG · FastAPI · AWS · Python
